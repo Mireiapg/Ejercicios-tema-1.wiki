@@ -19,4 +19,7 @@ Una de las características más interesantes de MySQL es que permite recurrir a
 
 
 
-![imagen](http://www.cepeu.edu.py/Foto%20para%20el%20curso%20de%20php.jpg)
+ 
+
+**·PHP** es un lenguaje de código abierto muy popular, adecuado para desarrollo web y que puede ser incrustado en HTML. Es popular porque un gran número de páginas y portales web están creadas con PHP. Código abierto significa que es de uso libre y gratuito para todos los programadores que quieran usarlo. Incrustado en HTML significa que en un mismo archivo vamos a poder combinar código PHP con código HTML, siguiendo unas reglas. El código es interpretado por un servidor web con un módulo de procesador de PHP que genera la página Web resultante.  
+![imagen](http://www.cepeu.edu.py/Foto%20para%20el%20curso%20de%20php.jpg) 
