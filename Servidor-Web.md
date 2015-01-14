@@ -8,6 +8,7 @@ Un servidor web es un programa especialmente diseñado para transferir datos de 
 -Manejar los errores por páginas no encontradas, informando al visitante y/o redirigiendo a páginas predeterminadas.  
 -Gestión de la información a transmitir en función de su formato e informar adecuadamente al navegador que está solicitando dicho recurso.  
 -Gestión de logs, es decir almacenar las peticiones recibidas, errores que se han producido y en general toda aquella información que puede ser registrada y analizada posteriormente para obtener las estadísticas de acceso al sitio web.  
+![imagen](https://www.digicert.com/images/apache-logo.gif)
 
 
 
