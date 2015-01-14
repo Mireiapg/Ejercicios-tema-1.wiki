@@ -33,3 +33,5 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 * Apache, el servidor web;  
 * MySQL, el gestor de bases de datos;  
 * Perl, PHP, o Python, lenguajes de programación.  
+![imagen](http://www.fixmedia.org/blog/wp-content/uploads/lamp.jpg)
+
