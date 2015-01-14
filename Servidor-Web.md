@@ -78,7 +78,7 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Lector de DVD o puerto USB.  
 *Conexión a Internet puede ser útil  
 
-**-Ubuntu Server 9**  
+**-Ubuntu Server 10**  
 *Procesador x86 a 700 MHz.  
 *Memoria RAM de 512 Mb.  
 *Disco Duro de 5 GB (swap incluida).  
@@ -86,7 +86,7 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Lector de DVD o puerto USB.  
 *Conexión a Internet puede ser útil
 
-**-Ubuntu Server 10**  
+**-Ubuntu Server 12**  
 *Procesador x86 a 700 MHz.  
 *Memoria RAM de 512 Mb.  
 *Disco Duro de 5 GB (swap incluida).  
