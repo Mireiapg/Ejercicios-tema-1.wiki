@@ -41,5 +41,5 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Apache, como Servidor web;
 *MySQL, como gestor de bases de datos;
 *PHP (generalmente), Perl, o Pyton, como lenguaje de programación.  
- El uso de un WAMP permite servir páginas html a internet, además de poder gestionar datos en ellas, al mismo tiempo un WAMP, proporciona lenguajes de programación para desarrollar aplicaciones web.
+ El uso de un WAMP permite servir páginas html a internet, además de poder gestionar datos en ellas, al mismo tiempo un WAMP, proporciona lenguajes de programación para desarrollar aplicaciones web.  
 ![imagen](http://1.bp.blogspot.com/-wN21N_seHtk/UX7r1PiXICI/AAAAAAAAAGA/66r-ZX-Nyik/s320/WAMPSERVER.jpg)
