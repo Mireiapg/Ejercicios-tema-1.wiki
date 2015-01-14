@@ -1,4 +1,4 @@
-##COMANDOS##  
+##COMANDOS  
 *Sudo reboot: para reiniciar la máquina  
 *Inconfig: para ver la dirección IP en la que estamos con la máquina  
 *Sudo apt-get update: refrescar listado de paquetes  
