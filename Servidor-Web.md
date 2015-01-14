@@ -53,4 +53,16 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
  *MySQL: Sistema Gestor de Bases de Datos.  
 
  *PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.    
-![imagen](http://i993.photobucket.com/albums/af51/gndx/servidor-mac-os-x.jpg)
+![imagen](http://i993.photobucket.com/albums/af51/gndx/servidor-mac-os-x.jpg)  
+
+###3.Enumera lenguajes de programación para desarrollar webs.  
+*Lenguaje HTML  
+*Lenguaje Javascript  
+*Lenguaje PHP  
+*Lenguaje ASP  
+*Lenguaje ASP.NET
+*Lenguaje JSP
+*Lenguaje Python  
+*Lenguaje Ruby  
+*Lenguaje VB.NET
+
