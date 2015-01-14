@@ -64,5 +64,8 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Lenguaje JSP
 *Lenguaje Python  
 *Lenguaje Ruby  
-*Lenguaje VB.NET
+*Lenguaje VB.NET  
+
+
+###4. Requisitos mínimos de un ordenador para instalar UBUNTU Server versiones 9,10,12,14
 
