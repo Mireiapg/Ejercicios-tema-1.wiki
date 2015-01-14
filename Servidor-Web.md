@@ -22,4 +22,14 @@ Una de las características más interesantes de MySQL es que permite recurrir a
  
 
 **·PHP** es un lenguaje de código abierto muy popular, adecuado para desarrollo web y que puede ser incrustado en HTML. Es popular porque un gran número de páginas y portales web están creadas con PHP. Código abierto significa que es de uso libre y gratuito para todos los programadores que quieran usarlo. Incrustado en HTML significa que en un mismo archivo vamos a poder combinar código PHP con código HTML, siguiendo unas reglas. El código es interpretado por un servidor web con un módulo de procesador de PHP que genera la página Web resultante.  
-![imagen](http://www.cepeu.edu.py/Foto%20para%20el%20curso%20de%20php.jpg) 
+![imagen](http://www.cepeu.edu.py/Foto%20para%20el%20curso%20de%20php.jpg)   
+
+###2.¿Qué es una lamp,wamp,mamp?
+**·LAMP**: El acrónimo LAMP se refiere a un conjunto de subsistemas de software necesarios para alcanzar una solución global, en este caso configurar sitios web o Servidores dinámicos con un esfuerzo reducido.  
+
+En las tecnologías LAMP esto se consigue mediante la unión de las siguientes tecnologías:  
+
+* Linux, el sistema operativo;  
+* Apache, el servidor web;  
+* MySQL, el gestor de bases de datos;  
+* Perl, PHP, o Python, lenguajes de programación.  
