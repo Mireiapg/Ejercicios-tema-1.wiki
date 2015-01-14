@@ -67,9 +67,26 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Lenguaje VB.NET  
 
 
-###4. Requisitos mínimos de un ordenador para instalar UBUNTU Server versiones 9,10,12,14
+###4. Requisitos mínimos de un ordenador para instalar UBUNTU Server versiones 9,10,12,14  
 
-**-Ubuntu Server 12**  
+
+**-Ubuntu Server 9**  
+*Procesador x86 a 700 MHz.  
+*Memoria RAM de 512 Mb.  
+*Disco Duro de 5 GB (swap incluida).  
+*Tarjeta gráfica y monitor capaz de soportar una resolución de 1024x768.  
+*Lector de DVD o puerto USB.  
+*Conexión a Internet puede ser útil  
+
+**-Ubuntu Server 9**  
+*Procesador x86 a 700 MHz.  
+*Memoria RAM de 512 Mb.  
+*Disco Duro de 5 GB (swap incluida).  
+*Tarjeta gráfica y monitor capaz de soportar una resolución de 1024x768.  
+*Lector de DVD o puerto USB.  
+*Conexión a Internet puede ser útil
+
+**-Ubuntu Server 10**  
 *Procesador x86 a 700 MHz.  
 *Memoria RAM de 512 Mb.  
 *Disco Duro de 5 GB (swap incluida).  
