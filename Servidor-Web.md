@@ -78,8 +78,8 @@ En las tecnologías LAMP esto se consigue mediante la unión de las siguientes t
 *Conexión a Internet puede ser útil.  
 
 **-Ubuntu Server 14**  
-*CPU 700MHz.
-*512 MiB RAM.
-*5GB de disco duro.
-*VGA compatible con una resolución de 1024×768.
-*Unidad de CD/DVD o USB para realizar la instalación.
+*CPU 700MHz.  
+*512 MiB RAM.  
+*5GB de disco duro.  
+*VGA compatible con una resolución de 1024×768.  
+*Unidad de CD/DVD o USB para realizar la instalación.  
