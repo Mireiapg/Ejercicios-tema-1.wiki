@@ -8,8 +8,13 @@ Un servidor web es un programa especialmente diseñado para transferir datos de 
 -Manejar los errores por páginas no encontradas, informando al visitante y/o redirigiendo a páginas predeterminadas.  
 -Gestión de la información a transmitir en función de su formato e informar adecuadamente al navegador que está solicitando dicho recurso.  
 -Gestión de logs, es decir almacenar las peticiones recibidas, errores que se han producido y en general toda aquella información que puede ser registrada y analizada posteriormente para obtener las estadísticas de acceso al sitio web.  
-![imagen](https://www.digicert.com/images/apache-logo.gif)
+![imagen](https://www.digicert.com/images/apache-logo.gif)  
 
+
+**·MYQSL** es un sistema de administración de bases de datos (Database Management System, DBMS) para bases de datos relacionales. Así, MySQL no es más que una aplicación que permite gestionar archivos llamados de bases de datos.  
+Una de las características más interesantes de MySQL es que permite recurrir a bases de datos multiusuario a través de la web y en diferentes lenguajes de programación que se adaptan a diferentes necesidades y requerimientos. Por otro lado, MySQL es conocida por desarrollar alta velocidad en la búsqueda de datos e información, a diferencia de sistemas anteriores. Las plataformas que utiliza son de variado tipo y entre ellas podemos mencionar LAMP, MAMP, SAMP, BAMP y WAMP (aplicables a Mac, Windows, Linux, BSD, Open Solaris, Perl y Phyton entre otras).  
+![imagen](http://4.bp.blogspot.com/-nhcVvF6zuxc/Uf_PyXZGnwI/AAAAAAAAAz0/fAAm4AXavuQ/s1600/mysql-logo.jpg)
+ 
 
 
 
