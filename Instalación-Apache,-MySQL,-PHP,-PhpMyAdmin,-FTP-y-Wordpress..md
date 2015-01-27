@@ -62,4 +62,13 @@ Para instalarlo en nuestro servidor pondremos: **$sudo apt-get install phpmyadmi
 Nos dirá que le digamos para que servidor lo queremos, elegiremos apache pulsando espacio. Después nos preguntara si queremos configurar la base de datos con dbconfig y le diremos que si, pondremos una contraseña y ya estará instalado.  
  Por último  para activarlo pondremos el comando  **$sudo php5enmod mcrypt** y después reiniciamos apache2: **$sudo service apache2 restart**    
 
+##**7. Instalación Wordpress  
+
+Primero debemos descargar una versión de Wordpress.  
+
+![imagen](http://grabilla.com/0511b-df84f78b-da54-4cf9-80ea-c7da370f05ba.png)  
+
+Lo subiremos mediante el programa filezilla a una carpeta de que debemos crear en nuestro servidor /home/servidor-15 con el nombre de wordpress. Lo localizaremos en nuestra parte y la arrastraremos hasta la parte del servidor donde hemos creado el directorio wordpress.  
+
+![imagen](http://grabilla.com/0511b-01fd68df-8add-48ba-8905-33dc28a13119.png)  
 
