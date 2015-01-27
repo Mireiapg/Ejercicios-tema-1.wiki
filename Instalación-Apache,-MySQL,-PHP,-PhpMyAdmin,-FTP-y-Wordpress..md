@@ -30,4 +30,13 @@ Nos hará una serie de preguntas que tendremos que contestar:
 Si todo esta correcto, saldrá algo así:  
 ![imagen](https://camo.githubusercontent.com/f1d5ba9f094279390f226717e00b4c23f134b824/687474703a2f2f67726162696c6c612e636f6d2f30353131382d64343430623032382d306637642d343862342d616432362d3032633637636163343364632e706e67)  
 
-Para salir de MYSQL simplemente pondremos quit.
+Para salir de MYSQL simplemente pondremos quit.  
+
+**3. Instalación Openssh**  
+Para instalar openssh en nuestro servidor, escribiremos el siguiente comando: **sudo apt-get install openssh-server**  
+
+**4. Instalación vsftpd**  
+
+Para instalar utilizaremos el comando : **$sudo apt-get install vsftpd**  
+Una vez instalado, lo configuraremos para que funcione. Primero haremos una copia de seguridad :**sudo cp vsftpd.conf vsftpd.old **    
+Una vez hemos hecho la copia, modificaremos el archivo vsftp.conf con el editor nano de ubuntu: **sudo nano vsftpd.conf** y modificaremos las siguientes lineas:   
