@@ -38,5 +38,5 @@ Para instalar openssh en nuestro servidor, escribiremos el siguiente comando: **
 **4. Instalación vsftpd**  
 
 Para instalar utilizaremos el comando : **$sudo apt-get install vsftpd**  
-Una vez instalado, lo configuraremos para que funcione. Primero haremos una copia de seguridad :**sudo cp vsftpd.conf vsftpd.old **    
+Una vez instalado, lo configuraremos para que funcione. Primero haremos una copia de seguridad : ** sudo cp vsftpd.conf vsftpd.old **    
 Una vez hemos hecho la copia, modificaremos el archivo vsftp.conf con el editor nano de ubuntu: **sudo nano vsftpd.conf** y modificaremos las siguientes lineas:   
