@@ -14,4 +14,15 @@ Una vez sabemos la ip que tenemos la pondremos en el navegador y nos llevará a 
 Para instalarlo, iremos a nuestro servidor y pondremos el siguiente comando: **sudo apt-get install mysql-server**  
 Nos pedirá la contraseña de usuario y comenzará a instalar mysql en nuestro servidor.
 Durante la instalación nos hará una pregunta que responderemos si y nos pedirá que creemos una contraseña para el usuario root.  
-![imagen](https://camo.githubusercontent.com/84755231386825a621595fe6e9417184b23ab50b/687474703a2f2f67726162696c6c612e636f6d2f30353131382d39313936653532372d643839332d346231642d393064662d3930366636333639653935312e706e67)  
+![imagen](https://camo.githubusercontent.com/84755231386825a621595fe6e9417184b23ab50b/687474703a2f2f67726162696c6c612e636f6d2f30353131382d39313936653532372d643839332d346231642d393064662d3930366636333639653935312e706e67)    
+
+
+Acto seguido instalaremos la base de datos MYSQL con el siguiente comando: **$sudo mysql_install_db**  
+Para asegurar la instalación pondremos el comando: **$sudo mysql_secure_installation**  
+Nos hará una serie de preguntas que tendremos que contestar:    
+
+-Change the root password? [Y/n]= ¿Cambiar la contraseña root? [Y/n] N  
+-Remove anonymous users? [Y/n]= ¿Quitar a los usuarios anónimos? Y  
+-Disallow root login remotely? [Y/n]= ¿Prohibir el login remoto del root? Y  
+-Remove test database and access to it?[Y/n] ¿Quitar la base test y su acceso? Y  
+-Reload privilege tables now? [Y/n]= ¿Re cargar los privilegios? Y  
