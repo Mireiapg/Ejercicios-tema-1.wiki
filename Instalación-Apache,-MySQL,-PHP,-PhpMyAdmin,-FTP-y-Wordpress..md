@@ -50,3 +50,7 @@ Guardamos el nuevo archivo con CTRL-X y reiniciamos para que se activen los camb
 
 **5. Instalación PHP5**  
 
+Para instalar PHP en nuestro servidor pondremos el siguiente comando: **$sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt**  
+ 
+Ahora vamos a configurarlo, para ello vamos a abrir el archivo dir.conf que se encuentra en la ruta /etc/apache2/mods-enabled/ y lo modificaremos con el editor nano de la siguiente manera: **sudo nano /etc/apache2/mods-enabled/dir.conf**
+
