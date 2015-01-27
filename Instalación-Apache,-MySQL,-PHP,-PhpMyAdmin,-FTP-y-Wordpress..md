@@ -7,4 +7,8 @@ Para comprobar que apache se ha instalado correctamente en nuestro servidor Ubun
 ![imagen](http://grabilla.com/0511b-cb292900-53ea-413c-b9e2-3f29fc4edebf.png)  
 
 Una vez sabemos la ip que tenemos la pondremos en el navegador y nos llevará a la página siguiente:   
-![imagen](http://grabilla.com/0511b-c798e0a3-ca71-45aa-b6f3-e1ffefd02ba9.png)
+![imagen](http://grabilla.com/0511b-c798e0a3-ca71-45aa-b6f3-e1ffefd02ba9.png)  
+
+
+**2- Instalación MySQL**  
+Para instalarlo, iremos a nuestro servidor y pondremos el siguiente comando: sudo apt-get install mysql-server
