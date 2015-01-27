@@ -10,7 +10,7 @@ Una vez sabemos la ip que tenemos la pondremos en el navegador y nos llevará a 
 ![imagen](http://grabilla.com/0511b-c798e0a3-ca71-45aa-b6f3-e1ffefd02ba9.png)  
 
 
-##**2- Instalación MySQL**##  
+##**2- Instalación MySQL**  
 Para instalarlo, iremos a nuestro servidor y pondremos el siguiente comando: **sudo apt-get install mysql-server**  
 Nos pedirá la contraseña de usuario y comenzará a instalar mysql en nuestro servidor.
 Durante la instalación nos hará una pregunta que responderemos si y nos pedirá que creemos una contraseña para el usuario root.  
@@ -32,10 +32,10 @@ Si todo esta correcto, saldrá algo así:
 
 Para salir de MYSQL simplemente pondremos quit.  
 
-##**3. Instalación Openssh**##  
+##**3. Instalación Openssh**    
 Para instalar openssh en nuestro servidor, escribiremos el siguiente comando: **sudo apt-get install openssh-server**  
 
-##**4. Instalación vsftpd**##  
+##**4. Instalación vsftpd**    
 
 Para instalar utilizaremos el comando : **$sudo apt-get install vsftpd**  
 Una vez instalado, lo configuraremos para que funcione. Primero haremos una copia de seguridad : ** sudo cp vsftpd.conf vsftpd.old **    
@@ -48,12 +48,15 @@ chroot_local_user=NO * Nos ayuda a que cada usuario acceda solo a su carpeta per
 
 Guardamos el nuevo archivo con CTRL-X y reiniciamos para que se activen los cambios.  
 
-##**5. Instalación PHP5**##  
+##**5. Instalación PHP5**    
 
 Para instalar PHP en nuestro servidor pondremos el siguiente comando: **$sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt**  
  
 Ahora vamos a configurarlo, para ello vamos a abrir el archivo dir.conf que se encuentra en la ruta /etc/apache2/mods-enabled/ y lo modificaremos con el editor nano de la siguiente manera: **sudo nano /etc/apache2/mods-enabled/dir.conf** lo que hay que hacer es pasar el archivo  index.php al principio, delante de index.html  
  Para finalizar reiniciamos apache con **$sudo service apache2 restart**  
+
+
+##**6. Instalación PhpMyAdmin
 
 
 
