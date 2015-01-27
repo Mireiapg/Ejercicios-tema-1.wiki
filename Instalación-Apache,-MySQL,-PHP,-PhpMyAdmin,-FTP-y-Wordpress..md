@@ -26,3 +26,8 @@ Nos hará una serie de preguntas que tendremos que contestar:
 -Disallow root login remotely? [Y/n]= ¿Prohibir el login remoto del root? Y  
 -Remove test database and access to it?[Y/n] ¿Quitar la base test y su acceso? Y  
 -Reload privilege tables now? [Y/n]= ¿Re cargar los privilegios? Y  
+
+Si todo esta correcto, saldrá algo así:  
+![imagen](https://camo.githubusercontent.com/f1d5ba9f094279390f226717e00b4c23f134b824/687474703a2f2f67726162696c6c612e636f6d2f30353131382d64343430623032382d306637642d343862342d616432362d3032633637636163343364632e706e67)  
+
+Para salir de MYSQL simplemente pondremos quit.
