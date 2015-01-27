@@ -72,3 +72,6 @@ Lo subiremos mediante el programa filezilla a una carpeta de que debemos crear e
 
 ![imagen](http://grabilla.com/0511b-01fd68df-8add-48ba-8905-33dc28a13119.png)  
 
+Una vez lo tenemos en nuestra carpeta, tenemos que copiarlo a su nueva ubicación con el siguiente comando (desde /home/servidor-4) **$sudo cp wordpress -r /var/www/html/**  
+
+Ahora debemos crear con PhpMyAdmin una base de datos para poder utilizar wordpress y configurarla, en el cotejo elegiremos utf-8 spanish. En el navegador ponemos la ip/wordpress (192.168.1.40/wordpress) y nos pedirá unos datos, una vez rellenados ya podemos trabajar con Wordpress
