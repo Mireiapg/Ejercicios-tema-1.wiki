@@ -56,7 +56,8 @@ Ahora vamos a configurarlo, para ello vamos a abrir el archivo dir.conf que se e
  Para finalizar reiniciamos apache con **$sudo service apache2 restart**  
 
 
-##**6. Instalación PhpMyAdmin
-
+##**6. Instalación PhpMyAdmin**  
+Para instalarlo en nuestro servidor pondremos: **$sudo apt-get install phpmyadmin**  
+Nos dirá que le digamos para que servidor lo queremos, elegiremos apache pulsando espacio. Después nos preguntara si queremos configurar la base de datos con dbconfig y le diremos que si, pondremos una contraseña y ya estará instalado. Por último  para activarlo pondremos el comando  **$sudo php5enmod mcrypt** y después reiniciamos apache2: **$sudo service apache2 restart**    
 
 
