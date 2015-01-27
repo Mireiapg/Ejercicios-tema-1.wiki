@@ -40,3 +40,12 @@ Para instalar openssh en nuestro servidor, escribiremos el siguiente comando: **
 Para instalar utilizaremos el comando : **$sudo apt-get install vsftpd**  
 Una vez instalado, lo configuraremos para que funcione. Primero haremos una copia de seguridad : ** sudo cp vsftpd.conf vsftpd.old **    
 Una vez hemos hecho la copia, modificaremos el archivo vsftp.conf con el editor nano de ubuntu: **sudo nano vsftpd.conf** y modificaremos las siguientes lineas:   
+anonimous_enable=NO * Hay que decirle que NO para deshabilitar usuarios anónimos  
+write_enable=YES * Para que los usuarios puedan subir y descargar archivos  
+local_umask=022 * Para que los usuarios vean solo su carpeta y no puedan navegar libremente por el sistema.  
+chroot_local_user=NO * Nos ayuda a que cada usuario acceda solo a su carpeta personal  
+
+Guardamos el nuevo archivo con CTRL-X y reiniciamos para que se activen los cambios.  
+
+**5. Instalación PHP5**  
+
