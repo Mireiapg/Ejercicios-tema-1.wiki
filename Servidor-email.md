@@ -29,7 +29,7 @@ Al eliminar los mensajes descargados, nuestro buzón no crecerá de forma indefi
 La ventaja principal que tiene este protocolo es que carpetas, mensajes, etc. se guardan en nuestro ordenador personal, con lo que nos permite leer el correo recibido sin estar conectado a la red. Además, liberamos espacio en nuestro buzón residentes en el servidor.  
 Es el más extendido (prácticamente todos los clientes de correo lo soportan) y es el ideal para conectarse siempre desde un mismo ordenador. En la Universidad de Zaragoza, un 50% de las conexiones se hacen utilizando el protocolo POP3.  
 
-**-Desventajas de usar POP3 **  
+**-Desventajas de usar POP3**  
  
 Todas las operaciones se realizan en el equipo local, excepto la descarga de mensajes. En el servidor no quedarrá reflejado ninguna acción sobre los mensajes.  
 Si los mensajes se descargan desde un ordenador (en el trabajo, por ejemplo), no estarán disponobles para su descarga desde otro (en casa, por ejemplo)  
@@ -41,7 +41,7 @@ Para poder descargar los mensajes desde varios ordenadores, podemos configurar l
 **IMAP**  
 Es un protocolo de red que nos permite acceder a mensajes de correo electrónico y que, además, están almacenados en un servidor. A través de este protocolo se puede acceder al email desde cualquier ordenador que posea una conexión a Internet.  
 
-**-Ventajas de usar IMAP  **
+**-Ventajas de usar IMAP**
 
 Comunicación bidireccional entre el servidor de correo y el cliente de correo electrónico, lo que permite que varios dispositivos trabajen con una misma cuenta viendo los cambios realizados por todos.  
 Los correos están en todo momento en el servidor, por lo que se puede acceder a ellos desde cualquier lugar, teniendo un dispositivo con acceso a internet.  
@@ -50,7 +50,7 @@ Al no descargarse los correos directamente en el dispositivo que accede al servi
 Es posible gestionar carpetas locales y archivos desde el servidor.  
 Permite la búsqueda de mensajes por medio de palabras claves.  
 
-**-Desventajas de usar IMAP ** 
+**-Desventajas de usar IMAP** 
 
 No es posible acceder a los correos sin acceso a internet.  
 En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor.  
