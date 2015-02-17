@@ -37,4 +37,62 @@ Las copias nocturnas realizadas de los buzones de correo solamente contienen los
 El cliente solamente tiene acceso al buzon de entrada (Inbox), quedando inaccesibles todas las demas carpetas que pudiran haberse creado (carpeta spam, por ejemplo)  
 Si alguien tiene acceso a nuestro ordenador, tendrá acceso también a nuestra correspondencia.  
 Para poder descargar los mensajes desde varios ordenadores, podemos configurar los clientes para que dejen copia en el servidor. Pero corremos el riesgo de acumular mensajes de forma indefinida, ocupando espacio y ralentizando el acceso.  
+
+**IMAP**  
+Es un protocolo de red que nos permite acceder a mensajes de correo electrónico y que, además, están almacenados en un servidor. A través de este protocolo se puede acceder al email desde cualquier ordenador que posea una conexión a Internet.  
+
+-Ventajas de usar IMAP  
+
+Comunicación bidireccional entre el servidor de correo y el cliente de correo electrónico, lo que permite que varios dispositivos trabajen con una misma cuenta viendo los cambios realizados por todos.  
+Los correos están en todo momento en el servidor, por lo que se puede acceder a ellos desde cualquier lugar, teniendo un dispositivo con acceso a internet.  
+En caso de una avería en el ordenador en el que esté configurado el buzón, o si por cualquier razón se elimina la cuenta, siempre es posible recuperar los correos.  
+Al no descargarse los correos directamente en el dispositivo que accede al servidor de correo no consume espacio local.  
+Es posible gestionar carpetas locales y archivos desde el servidor.  
+Permite la búsqueda de mensajes por medio de palabras claves.  
+
+-Desventajas de usar IMAP  
+
+No es posible acceder a los correos sin acceso a internet.  
+En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor.  
+Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la única excepción es la carpeta de la Bandeja de entrada).  
+
+2.- Definir las características principales de los servidores de correo Microsoft Exchange, Exim, postfix, qmail y sendmail.  
+
+**Microsoft Exchange**  
+·Seguridad:  
+Listas de distribución restringidas a usuarios autenticados.    
+Soporte para listas en tiempo real de seguridad y bloqueo  
+Filtración para mensajes recibidos  
+Integración antispam  
+Seguridad en Clustering  
+Permisos administrativos  
+Envíos restringidos  
+
+·Rendimiento:
+Bloqueo de mensajes "fuera de la oficina" en listas de distribución.  
+Rendimiento en la sincronizacion con Outlook.  
+Memoria de almacenamiento de caché para miembros de listas de distribución.  
+Distribución mejorada de correo en internet por DNS  
+
+·Sencillez de configuración:   
+
+
+
+
+3.- ¿Qué son los webmail?  
  
+Es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.  
+Este servicio es muy útil, ya que puedes leer, enviar y organizar tu correo electrónico desde cualquier ordenador, desde cualquier parte del mundo, con conexión a Internet.  
+La privacidad de los usuarios de webmail se lleva a cabo mediante la utilización de nombres de usuario y contraseña únicos.
+
+Los más conocidos son:  
+- Yahoo
+- Hotmail
+- Msn
+- Gmail
+
+
+
+
+
+
