@@ -3,33 +3,33 @@
 **SMTP**  
 El protocolo SMTP (Protocolo simple de transferencia de correo) es el protocolo estándar que permite la transferencia de correo de un servidor a otro mediante una conexión punto a punto, funciona en linea. El protocolo SMTP funciona con comandos de textos enviados al servidor SMTP. A cada comando enviado por el cliente le sigue una respuesta del servidor SMTP compuesta por un número y un mensaje descriptivo.   
 
--Ventajas de usar SMTP  
+**-Ventajas de usar SMTP**  
 Es un protocolo de servidor, no de cliente  
 Le permite crear un número ilimitado de direcciones de correo electrónico en su servidor de correo, sin tener que preocuparse acerca de los alias, etc.  
--Desventajas de usar SMTP  
+**-Desventajas de usar SMTP**  
 Necesita una IP publica  
 
 **POP**  
 Uno de los protocolos utilizados por clientes de email (Windows Mail, Outlook, etc) para recibir mensajes en el servidor de email. Los mensajes son transferidos desde el servidor hacia la computadora local cuando el usuario se conecta al servidor. Después de recibir los mensajes, la conexión puede interrumpirse, procediéndose a la lectura de los mensajes sin necesidad de continuar conectado al servidor.   
 
--Ventajas de usar POP  
+**-Ventajas de usar POP**  
 Poder utilizar un programa especializado en la gestión de correos para descargarlos a la computadora y poder leerlos posteriormente, aún sin tener conexión a internet.  
 No es necesario tener un gran espacio de almacenamiento en nuestro servidor de correo, ya que todo se descarga a la computadora   
 
--Desventajas de usar POP  
+**-Desventajas de usar POP**  
 Si la computadora donde están almacenados los correos descargados se daña, es extraviada o robada también se pierden los correos  
 
 **POP3**  
 Es un protocolo de acceso a los mensajes almacenados en el servidor sencillo y agil. El cliente se conecta al servidor y descarga los mensajes recibidos recientemente, almacenandolos en el ordenador personal del usuario. Los mensajes descargados se eliminan del servidor, excepto que el usuario haya indicado lo contrario.  
 
--Ventajas de usar POP3
+**-Ventajas de usar POP3**
 
 Los mensajes, así como su clasificación en carpetas se almacenan en nuestro ordenador. Su lectura y gestión puede hacerse sin estar conectado al servidor.  
 Al eliminar los mensajes descargados, nuestro buzón no crecerá de forma indefinida, lo cual evitará la saturacirón de nuestra cuenta y el acceso será mas ágil.    
 La ventaja principal que tiene este protocolo es que carpetas, mensajes, etc. se guardan en nuestro ordenador personal, con lo que nos permite leer el correo recibido sin estar conectado a la red. Además, liberamos espacio en nuestro buzón residentes en el servidor.  
 Es el más extendido (prácticamente todos los clientes de correo lo soportan) y es el ideal para conectarse siempre desde un mismo ordenador. En la Universidad de Zaragoza, un 50% de las conexiones se hacen utilizando el protocolo POP3.  
 
--Desventajas de usar POP3   
+**-Desventajas de usar POP3 **  
  
 Todas las operaciones se realizan en el equipo local, excepto la descarga de mensajes. En el servidor no quedarrá reflejado ninguna acción sobre los mensajes.  
 Si los mensajes se descargan desde un ordenador (en el trabajo, por ejemplo), no estarán disponobles para su descarga desde otro (en casa, por ejemplo)  
@@ -41,7 +41,7 @@ Para poder descargar los mensajes desde varios ordenadores, podemos configurar l
 **IMAP**  
 Es un protocolo de red que nos permite acceder a mensajes de correo electrónico y que, además, están almacenados en un servidor. A través de este protocolo se puede acceder al email desde cualquier ordenador que posea una conexión a Internet.  
 
--Ventajas de usar IMAP  
+**-Ventajas de usar IMAP  **
 
 Comunicación bidireccional entre el servidor de correo y el cliente de correo electrónico, lo que permite que varios dispositivos trabajen con una misma cuenta viendo los cambios realizados por todos.  
 Los correos están en todo momento en el servidor, por lo que se puede acceder a ellos desde cualquier lugar, teniendo un dispositivo con acceso a internet.  
@@ -50,13 +50,13 @@ Al no descargarse los correos directamente en el dispositivo que accede al servi
 Es posible gestionar carpetas locales y archivos desde el servidor.  
 Permite la búsqueda de mensajes por medio de palabras claves.  
 
--Desventajas de usar IMAP  
+**-Desventajas de usar IMAP ** 
 
 No es posible acceder a los correos sin acceso a internet.  
 En caso de hacer un uso intensivo del servicio de correo, es necesaria una gran cantidad de espacio de almacenamiento en el servidor.  
 Las carpetas que se hayan creado con IMAP no podrán ser leídas usando POP (la única excepción es la carpeta de la Bandeja de entrada).  
 
-2.- Definir las características principales de los servidores de correo Microsoft Exchange, Exim, postfix, qmail y sendmail.  
+####2.- Definir las características principales de los servidores de correo Microsoft Exchange, Exim, postfix, qmail y sendmail.  
 
 **Microsoft Exchange**  
 ·Seguridad:  
@@ -79,7 +79,7 @@ Distribución mejorada de correo en internet por DNS
 
 
 
-3.- ¿Qué son los webmail?  
+####3.- ¿Qué son los webmail?  
  
 Es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.  
 Este servicio es muy útil, ya que puedes leer, enviar y organizar tu correo electrónico desde cualquier ordenador, desde cualquier parte del mundo, con conexión a Internet.  
