@@ -76,6 +76,27 @@ Distribución mejorada de correo en internet por DNS
 
 ·Sencillez de configuración:   
 
+**Postfix**  
+
+·Seguridad:  
+Gran Seguridad: Desde el comienzo de su diseño ésta ha sido una de sus premisas fundamentales. De este modo, nos provee de:  
+Seguridad frente a ataques contra el servidor  
+Seguridad contra el uso inadecuado (spam, relay, etc.), debido a que soporta directamente (sin modificaciones suplementarias) listas negras y que es complicado configurarlo como relay abierto. Además, se puede instalar Postfix de forma que corra en modo chroot, lo que le confiere a su operativa más seguridad.  
+Filtrado de cabeceras y cuerpos de mensajes por expresiones regulares.  
+Cada proceso corre con los mínimos permisos necesarios para realizar su tarea (ventaja dada por su modularidad).   
+
+·Rendimiento:  
+Gran Rendimiento: Postfix puede procesar cientos de miles o millones de mensajes al día sin problemas. De hecho, según la documentación, un "PC normal" puede recibir y entregar hasta un millón de mensajes distintos al día con Postfix. Esta potencia se debe en partea su modularidad, que además viene con el añadido de que se pueden definir ciertos parámetros para cada uno de los procesos, como el número máximo de procesos simultáneos de un tipo, activar o desactivar un proceso (funcionalidad) innecesario, etc., que permiten optimizar aún más su funcionamiento. Además, el sistema de gestión de colas de mensajes es también modular, consistiendo en 4 colas distintas que está procesadas muy eficientemente.  
+
+·Sencillez configuración:    
+Facilidad de configuración  
+Con los dos ficheros de configuración: main.cf y master.cf se controla todo, y además están muy bien explicados.  
+Uso sencillo de listas negras.  
+
+·Documentación disponible:  
+Abundante documentación, y de calidad: Aunque en su mayoría, en inglés.
+
+
 
 
 
@@ -90,7 +111,6 @@ La privacidad de los usuarios de webmail se lleva a cabo mediante la utilizació
 - Hotmail
 - Msn
 - Gmail
-
 
 
 
