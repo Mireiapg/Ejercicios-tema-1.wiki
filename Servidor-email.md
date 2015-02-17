@@ -16,4 +16,23 @@ Uno de los protocolos utilizados por clientes de email (Windows Mail, Outlook, e
 Poder utilizar un programa especializado en la gestión de correos para descargarlos a la computadora y poder leerlos posteriormente, aún sin tener conexión a internet.  
 No es necesario tener un gran espacio de almacenamiento en nuestro servidor de correo, ya que todo se descarga a la computadora   
 
+-Desventajas de usar POP  
+Si la computadora donde están almacenados los correos descargados se daña, es extraviada o robada también se pierden los correos  
+
+**POP3**  
+Es un protocolo de acceso a los mensajes almacenados en el servidor sencillo y agil. El cliente se conecta al servidor y descarga los mensajes recibidos recientemente, almacenandolos en el ordenador personal del usuario. Los mensajes descargados se eliminan del servidor, excepto que el usuario haya indicado lo contrario.  
+
+-Ventajas de usar POP3
+
+Los mensajes, así como su clasificación en carpetas se almacenan en nuestro ordenador. Su lectura y gestión puede hacerse sin estar conectado al servidor.  
+Al eliminar los mensajes descargados, nuestro buzón no crecerá de forma indefinida, lo cual evitará la saturacirón de nuestra cuenta y el acceso será mas ágil.    
+La ventaja principal que tiene este protocolo es que carpetas, mensajes, etc. se guardan en nuestro ordenador personal, con lo que nos permite leer el correo recibido sin estar conectado a la red. Además, liberamos espacio en nuestro buzón residentes en el servidor.  
+Es el más extendido (prácticamente todos los clientes de correo lo soportan) y es el ideal para conectarse siempre desde un mismo ordenador. En la Universidad de Zaragoza, un 50% de las conexiones se hacen utilizando el protocolo POP3.  
+- Desventajas de usar POP3  
+Todas las operaciones se realizan en el equipo local, excepto la descarga de mensajes. En el servidor no quedarrá reflejado ninguna acción sobre los mensajes.  
+Si los mensajes se descargan desde un ordenador (en el trabajo, por ejemplo), no estarán disponobles para su descarga desde otro (en casa, por ejemplo)  
+Las copias nocturnas realizadas de los buzones de correo solamente contienen los mensajes residentes en el servidor en el momento de hacer la copia. No se incluye aquellos mensajes que se han ido descargando a lo largo del día.  
+El cliente solamente tiene acceso al buzon de entrada (Inbox), quedando inaccesibles todas las demas carpetas que pudiran haberse creado (carpeta spam, por ejemplo)  
+Si alguien tiene acceso a nuestro ordenador, tendrá acceso también a nuestra correspondencia.  
+Para poder descargar los mensajes desde varios ordenadores, podemos configurar los clientes para que dejen copia en el servidor. Pero corremos el riesgo de acumular mensajes de forma indefinida, ocupando espacio y ralentizando el acceso.  
  
