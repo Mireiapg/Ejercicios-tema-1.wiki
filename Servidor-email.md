@@ -28,7 +28,9 @@ Los mensajes, así como su clasificación en carpetas se almacenan en nuestro or
 Al eliminar los mensajes descargados, nuestro buzón no crecerá de forma indefinida, lo cual evitará la saturacirón de nuestra cuenta y el acceso será mas ágil.    
 La ventaja principal que tiene este protocolo es que carpetas, mensajes, etc. se guardan en nuestro ordenador personal, con lo que nos permite leer el correo recibido sin estar conectado a la red. Además, liberamos espacio en nuestro buzón residentes en el servidor.  
 Es el más extendido (prácticamente todos los clientes de correo lo soportan) y es el ideal para conectarse siempre desde un mismo ordenador. En la Universidad de Zaragoza, un 50% de las conexiones se hacen utilizando el protocolo POP3.  
--Desventajas de usar POP3  
+
+-Desventajas de usar POP3   
+ 
 Todas las operaciones se realizan en el equipo local, excepto la descarga de mensajes. En el servidor no quedarrá reflejado ninguna acción sobre los mensajes.  
 Si los mensajes se descargan desde un ordenador (en el trabajo, por ejemplo), no estarán disponobles para su descarga desde otro (en casa, por ejemplo)  
 Las copias nocturnas realizadas de los buzones de correo solamente contienen los mensajes residentes en el servidor en el momento de hacer la copia. No se incluye aquellos mensajes que se han ido descargando a lo largo del día.  
